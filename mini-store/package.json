@@ -1,0 +1,9 @@
+{
+  "name": "mini-store",
+  "version": "1.0.0",
+  "description": "Mini online store for practicing UI automation testing (zero dependencies)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=22.13" },
+  "license": "MIT"
+}
